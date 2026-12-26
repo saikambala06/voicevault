@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<media-capabilities xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- VoiceVault sends original videos to the server; never ask Android to make a smaller/transcoded copy. -->
+    <format android:name="HEVC" supported="true" />
+    <format android:name="HDR10" supported="true" />
+    <format android:name="HDR10Plus" supported="true" />
+</media-capabilities>

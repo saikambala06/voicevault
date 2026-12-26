@@ -1,0 +1,5 @@
+<paths>
+    <cache-path name="originals" path="originals/" />
+    <files-path name="inbox" path="inbox/" />
+    <external-path name="phone" path="." />
+</paths>

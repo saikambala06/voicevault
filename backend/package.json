@@ -1,0 +1,25 @@
+{
+  "name": "voicevault-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "VoiceVault API. Stores original files in MongoDB (GridFS) and runs on Vercel.",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --watch dev.js",
+    "test": "node --test --test-concurrency=1 test/*.test.js",
+    "reset-password": "node --env-file-if-exists=.env scripts/reset-password.js",
+    "test:local": "node run-tests.mjs"
+  },
+  "dependencies": {
+    "@vercel/functions": "^4.0.7",
+    "express": "^5.3.0",
+    "jose": "^6.3.1",
+    "mongodb": "^7.10.1"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^12.1.0"
+  }
+}
